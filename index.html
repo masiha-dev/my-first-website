@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MASIHA — Personal Portfolio</title>
+    <meta
+        name="description"
+        content="The personal portfolio of Masiha, a web developer, aspiring AI engineer, and creative technologist based in Bushehr, Iran."
+    >
+    <meta name="author" content="Masiha">
+    <meta name="theme-color" content="#080808">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- هدر و منوی سایت -->
+<header class="site-header" id="site-header">
+    <div class="container nav-container">
+        <a class="brand-logo" href="#home" aria-label="Masiha home">
+            MASIHA<span class="accent">.</span>
+        </a>
+
+        <!-- منوی نمایش داده‌شده در صفحه‌های بزرگ -->
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#spydr">SPYDR</a>
+            <a href="#journey">Journey</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- دکمه منوی موبایل؛ عملکردش را در قسمت JavaScript اضافه می‌کنیم -->
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <!-- منوی موبایل -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#spydr">SPYDR</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- محتوای اصلی صفحه -->
+<main id="main-content">
+
+    <!-- بخش معرفی -->
+    <section class="hero-section" id="home">
+        <div class="container hero-content">
+            <p class="eyebrow">DIGITAL IDENTITY / PORTFOLIO</p>
+
+            <h1 class="hero-title">
+                MASIHA<span class="accent">.</span>
+            </h1>
+
+            <p class="hero-subtitle">Developer. Creator. Always evolving.</p>
+
+            <p class="hero-role">
+                Focused on
+                <span class="accent" id="role-text">Creative Technology</span>
+            </p>
+
+            <p class="hero-description">
+                I build digital projects, explore web technologies and artificial
+                intelligence, and shape a creative identity at the intersection of
+                technology and design.
+            </p>
+
+            <div class="hero-actions">
+                <a class="button button-primary" href="#projects">Explore my work</a>
+                <a class="button button-secondary" href="#contact">Get in touch</a>
+            </div>
+
+            <a class="scroll-cue" href="#about" aria-label="Scroll to the About section">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line" aria-hidden="true"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- درباره من -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <p class="section-kicker">01 / BACKGROUND</p>
+            <h2 class="section-title">
+                Beyond the code<span class="accent">.</span>
+            </h2>
+
+            <div class="about-grid">
+                <div class="profile-frame">
+                    <!-- Masiha profile placeholder -->
+                    <img
+                        class="profile-image"
+                        src="assets/images/porfile.jpg"
+                        alt="Portrait of Masiha"
+loading="lazy"
+                    >
+                    <span class="image-caption">MASIHA / BUSHEHR, IRAN</span>
+                </div>
+
+                <div class="about-copy">
+                    <h3>Curious by nature. Driven by making things.</h3>
+
+                    <p>
+                        I am an aspiring AI engineer and web developer with an
+                        intermediate programming background. I learn through practice:
+                        building projects, testing ideas, and improving my skills step
+                        by step.
+                    </p>
+
+                    <p>
+                        My interests connect technology with personal expression,
+                        including front-end development, artificial intelligence,
+                        street culture, motorcycles, visual storytelling, and branding.
+                    </p>
+
+                    <blockquote class="philosophy">
+                        “Learn by building. Experiment without fear. Create something
+                        that feels like you.”
+                    </blockquote>
+
+                    <div class="about-facts">
+                        <div class="fact">
+                            <strong>B2</strong>
+                            <span>English level</span>
+                        </div>
+                        <div class="fact">
+                            <strong>Bushehr</strong>
+                            <span>Based in Iran</span>
+                        </div>
+                        <div class="fact">
+                            <strong>SPYDR</strong>
+                            <span>Creative identity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- مهارت‌ها -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <p class="section-kicker">02 / CAPABILITIES</p>
+            <h2 class="section-title">
+                Skills & knowledge<span class="accent">.</span>
+            </h2>
+            <p class="section-intro">
+                Skills I use, study, and keep developing through practical projects.
+            </p>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="card-index">01</span>
+                    <h3>Development</h3>
+                    <ul>
+                        <li>HTML5 and semantic markup</li>
+                        <li>CSS3, Flexbox, and Grid</li>
+                        <li>Vanilla JavaScript</li>
+                        <li>Responsive web design</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <span class="card-index">02</span>
+                    <h3>Technology</h3>
+                    <ul>
+                        <li>Artificial intelligence fundamentals</li>
+                        <li>AI tools and prompt engineering</li>
+                        <li>APIs and integrations</li>
+                        <li>Git and GitHub basics</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card">
+                    <span class="card-index">03</span>
+                    <h3>Creative direction</h3>
+                    <ul>
+                        <li>Visual identity and branding</li>
+                        <li>UI and UX concepts</li>
+                        <li>Creative content direction</li>
+                        <li>Visual storytelling</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- پروژه‌ها -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <p class="section-kicker">03 / SELECTED WORK</p>
+            <h2 class="section-title">
+                Projects in progress<span class="accent">.</span>
+            </h2>
+            <p class="section-intro">
+A selection of personal builds, experiments, and concepts.
+            </p>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <p class="project-number">PROJECT / 01</p>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A custom portfolio bringing together web development, personal
+                        branding, and creative experiments.
+                    </p>
+                    <div class="tag-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/images/project-musicbot.jpg" alt="Music Bot" class="project-image">
+                    <p class="project-number">PROJECT / 02</p>
+                    <h3>Telegram Music Bot</h3>
+                    <p>
+                        A Telegram bot project focused on music discovery and sharing
+                        audio through chat.
+                    </p>
+                    <div class="tag-list">
+                        <span>Telegram</span>
+                        <span>Bot</span>
+                        <span>Automation</span>
+                    </div>
+                    <a
+                        class="text-link"
+                        href="https://t.me/luffyriderbot"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Open the bot ↗️
+                    </a>
+            
+                e>
+<article class="project-card"></article>
+<img src="assets/images/project-hotel.jpg" alt="Hotel Khorshid" class="project-image">
+
+                <article class="project-card">
+                    <p class="project-number">PROJECT / 03</p>
+                    <h3>Hotel Khorshid</h3>
+                    <p>
+                        A website concept for a coastal hotel in Bushehr, focused on
+                        hospitality, presentation, and a clear booking experience.
+                    </p>
+                    <div class="tag-list">
+                        <span>Web concept</span>
+                        <span>UI / UX</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="assets/images/project-ai.jpg" alt="AI Experiments" class="project-image">
+                    <p class="project-number">PROJECT / 04</p>
+                    <h3>AI Experiments</h3>
+                    <p>
+                        Personal experiments with AI tools, APIs, and small automation
+                        ideas for creative and digital workflows.
+                    </p>
+                    <div class="tag-list">
+                        <span>AI</span>
+                        <span>Research</span>
+                        <span>Experiments</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- هویت خلاقانه SPYDR -->
+    <section class="section spydr-section" id="spydr">
+        <div class="container">
+            <p class="section-kicker">04 / CREATIVE IDENTITY</p>
+            <h2 class="spydr-title">SPYDR<span class="accent">_</span></h2>
+            <p class="section-intro">
+                A creative outlet where technology meets motorcycles, cinema, and
+                visual design.
+            </p>
+
+            <div class="spydr-grid">
+                <article class="spydr-card">
+                    <span class="spydr-symbol">01</span>
+                    <h3>Web & technology</h3>
+                    <p>
+                        Exploring the digital tools and ideas behind modern creative
+                        work.
+                    </p>
+                </article>
+
+                <article class="spydr-card">
+                    <span class="spydr-symbol">02</span>
+                    <h3>Motorcycle culture</h3>
+                    <p>
+                        Inspired by machines, movement, mechanical design, and the
+                        visual language of the road.
+                    </p>
+                </article>
+
+                <article class="spydr-card">
+                    <span class="spydr-symbol">03</span>
+<h3>Cinema & storytelling</h3>
+                    <p>
+                        Interested in expressive visuals, cinematic ideas, and stories
+                        with a distinct point of view.
+                    </p>
+                </article>
+            </div>
+
+            <div class="spydr-gallery">
+                <!-- این دو تصویر را بعداً در پوشه assets/images قرار بده -->
+                <img
+                    src="assets/images/spydr.jpg"
+                    alt="SPYDR creative identity concept"
+                    loading="lazy"
+                >
+                <img
+                    src="assets/images/motorcycle.jpg"
+            
+                    alt="Motorcycle-inspired visual"
+                    loading="lazy"
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- ایده برند لباس -->
+    <section class="section fashion-section" id="fashion">
+        <div class="container fashion-layout">
+            <div>
+                <p class="section-kicker">05 / CREATIVE VENTURE</p>
+                <h2 class="section-title">
+                    Experimental streetwear<span class="accent">.</span>
+                </h2>
+                <p>
+                    A developing apparel concept exploring dark minimalism, bold
+                    typography, oversized silhouettes, and a distinctive youth
+                    identity.
+                </p>
+                <p class="project-status">STATUS: CONCEPT DEVELOPMENT</p>
+            </div>
+
+            <!-- Streetwear concept placeholder -->
+            <img
+                class="fashion-image"
+                src="assets/images/fashion.svg"
+                alt="Streetwear fashion concept"
+                loading="lazy"
+            >
+        </div>
+    </section>
+
+    <!-- مسیر یادگیری و برنامه آینده -->
+    <section class="section journey-section" id="journey">
+        <div class="container">
+            <p class="section-kicker">06 / THE JOURNEY</p>
+            <h2 class="section-title">
+                Learning by building<span class="accent">.</span>
+            </h2>
+
+            <div class="journey-list">
+                <article class="journey-item">
+                    <span class="journey-label">FOUNDATIONS</span>
+                    <div>
+                        <h3>Learning the building blocks</h3>
+                        <p>
+                            Developing a foundation in web technologies, programming,
+                            and practical workflows.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="journey-item">
+                    <span class="journey-label">CURRENT FOCUS</span>
+                    <div>
+                        <h3>Building and experimenting</h3>
+                        <p>
+                            Improving JavaScript, making web projects, exploring AI,
+                            and developing the SPYDR identity.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="journey-item">
+                    <span class="journey-label">NEXT DIRECTION</span>
+                    <div>
+                        <h3>Growing into advanced technology</h3>
+                        <p>
+                            Continuing toward deeper software and AI knowledge while
+                            creating useful and original digital work.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- راه‌های ارتباطی و فرم تماس -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <p class="section-kicker">07 / GET IN TOUCH</p>
+            <h2 class="section-title">Have an idea?<span class="accent">.</span></h2>
+            <p class="section-intro">
+                Replace the example email and social links below with your own details.
+            </p>
+
+            <div class="contact-layout">
+<div class="contact-details">
+                    <h3>Contact details</h3>
+                    <p>For project ideas, collaboration, or a friendly conversation:</p>
+
+                    <!-- این ایمیل نمونه است؛ بعداً با ایمیل خودت عوضش کن -->
+                    <a class="text-link" href="mailto:your-email@example.com">
+                        your-email@example.com
+                    </a>
+
+                    <p class="contact-location">Bushehr, Iran</p>
+
+                    <!-- لینک‌های نمونه؛ با آدرس شبکه‌های اجتماعی خودت جایگزین کن -->
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗️</a>
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗️</a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗️</a>
+                    </div>
+                </div>
+
+                <!-- فرم استاتیک؛ در قسمت JavaScript با برنامه ایمیل دستگاه کار می‌کند -->
+                <div class="form-group">
+    <label for="contact-email">Email</label>
+    <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+</div>
+
+<div class="form-group">
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+</div>
+
+<button class="button button-primary" type="submit">Send Message</button>
+
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- پاورقی سایت -->
+<footer class="site-footer">
+    <div class="container footer-content">
+        <a class="brand-logo footer-logo" href="#home">
+            MASIHA<span class="accent">.</span>
+        </a>
+
+        <p>Learn by building. Experiment without fear.</p>
+
+        <p class="copyright">
+            &copy; <span id="current-year">2026</span> MASIHA. Built with intention.
+        </p>
+    </div>
+</footer>
+
+<!-- فایل JavaScript را در قسمت سوم در این مسیر می‌سازیم -->
+<script src="js/script.js"></script>
+</body>
+</html>
